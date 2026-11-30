@@ -1,6 +1,6 @@
 ---
 name: state-machine-audit
-description: Audits a codebase using Tobi Lütke's verification-engineering workflow: uncovers implicit state machines, models critical ones in TLA+ to find edge-case bugs, flags security vulnerabilities, and produces a structured architectural report. Use when the user wants to audit a codebase for implicit state machines, verify a workflow with TLA+, or asks for a state-machine, formal-verification, or edge-case bug review.
+description: "Audits a codebase using Tobi Lütke's verification-engineering workflow: uncovers implicit state machines, models critical ones in TLA+ to find edge-case bugs, flags security vulnerabilities, and produces a structured architectural report. Use when the user wants to audit a codebase for implicit state machines, verify a workflow with TLA+, or asks for a state-machine, formal-verification, or edge-case bug review."
 ---
 
 # Codebase State Machine & Formal Verification Audit
