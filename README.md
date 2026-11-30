@@ -34,6 +34,7 @@ The CLI auto-detects your coding agent (Claude Code, Cursor, Amp, etc.) and inst
 - **[spark](./skills/spark/SKILL.md)** — Collaborative brainstorming that walks a raw idea to a committed spec, then stops. Includes a hard gate that blocks coding until the design is approved.
 - **[explain-diff-html](./skills/explain-diff-html/SKILL.md)** — Produces a rich, interactive single-file HTML explanation of a code change, diff, branch, or PR, with background, intuition, walkthrough, and a quiz. (via [gist](https://gist.github.com/geoffreylitt/a29df1b5f9865506e8952488eac3d524))
 - **[demo-optimization](./skills/demo-optimization/SKILL.md)** — Optimizes product demos, prototype presentations, and hackathon pitches.
+- **[state-machine-audit](./skills/state-machine-audit/SKILL.md)** — Read-only audit that uncovers implicit state machines in a codebase, models the riskiest ones in TLA+ to surface edge-case bugs, flags security flaws, and produces a structured report. (via [Tobi Lütke on David Senra](https://youtu.be/w0oOxs0WKNk?t=2557))
 
 ## Layout
 
