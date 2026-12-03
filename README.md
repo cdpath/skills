@@ -22,7 +22,7 @@ The CLI auto-detects your coding agent (Claude Code, Cursor, Amp, etc.) and inst
 
 ## Skills
 
-- **[ask-neon](./skills/ask-neon/SKILL.md)** — On explicit request, Gemini 4 Neon sets quality criteria for the task, does the work, and checks the result against them.
+- **[ask-neon](./skills/ask-neon/SKILL.md)** — On explicit request, Gemini 4 Neon sets quality criteria and a floor for the task, does the work, and checks the result against them. (via [@realWeZZard](https://x.com/realWeZZard/status/2128038642354688221))
 - **[homework-cli](./skills/homework-cli/SKILL.md)** — Fetches and analyzes student homework from the welife001 parent-side API using the `homework` CLI.
 - **[anki-connect](./skills/anki-connect/SKILL.md)** — Uses AnkiConnect to inspect and automate Anki through the local HTTP API, with warnings for mutating and destructive actions.
 - **[anki-vocab-cards](./skills/anki-vocab-cards/SKILL.md)** — Creates source-backed Anki vocabulary and phrase cards for working vocabulary.
@@ -36,6 +36,7 @@ The CLI auto-detects your coding agent (Claude Code, Cursor, Amp, etc.) and inst
 - **[explain-diff-html](./skills/explain-diff-html/SKILL.md)** — Produces a rich, interactive single-file HTML explanation of a code change, diff, branch, or PR, with background, intuition, walkthrough, and a quiz. (via [gist](https://gist.github.com/geoffreylitt/a29df1b5f9865506e8952488eac3d524))
 - **[demo-optimization](./skills/demo-optimization/SKILL.md)** — Optimizes product demos, prototype presentations, and hackathon pitches.
 - **[state-machine-audit](./skills/state-machine-audit/SKILL.md)** — Read-only audit that uncovers implicit state machines in a codebase, models the riskiest ones in TLA+ to surface edge-case bugs, flags security flaws, and produces a structured report. (via [Tobi Lütke on David Senra](https://youtu.be/w0oOxs0WKNk?t=2557))
+- **[deslopify](./skills/deslopify/SKILL.md)** — Read-only simplification survey that surfaces accidental complexity, patchwork states, and redundant glue with exact citations, plus commit-per-item implementation of selected findings. (derived from [apache/asyncband](https://github.com/apache/asyncband/blob/b6b8adff/.agents/skills/deslopify/SKILL.md))
 
 ## Layout
 

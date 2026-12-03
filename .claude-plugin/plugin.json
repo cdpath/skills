@@ -14,6 +14,7 @@
     "./skills/explain-diff-html",
     "./skills/demo-optimization",
     "./skills/state-machine-audit",
+    "./skills/deslopify",
     "./skills/ask-neon"
   ]
 }
